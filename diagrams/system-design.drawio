@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="HoaaAGZ5-Qg3qpAEXr8B">
+    <mxGraphModel dx="2398" dy="846" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="50UiZk-SPjA7rH6rl8C--1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;labelPosition=center;verticalLabelPosition=top;verticalAlign=bottom;fontStyle=3;fontSize=27;fontFamily=Verdana;labelBackgroundColor=light-dark(#0a66f0, #436697);labelBorderColor=none;spacingTop=7;spacing=7;fillColor=#fad9d5;strokeColor=#ae4132;" value="System Design Simulator" vertex="1">
+          <mxGeometry height="780" width="770" x="-810" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="Angular frontend" vertex="1">
+          <mxGeometry height="60" width="120" x="-650" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--6" parent="1" style="whiteSpace=wrap;html=1;rounded=1;fontFamily=Verdana;fontSize=16;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="Simulation Engine" vertex="1">
+          <mxGeometry height="60" width="120" x="-350" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--30" edge="1" parent="1" source="50UiZk-SPjA7rH6rl8C--8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="50UiZk-SPjA7rH6rl8C--11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--8" parent="1" style="whiteSpace=wrap;html=1;rounded=1;fontFamily=Verdana;fontSize=16;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="Simulation Core" vertex="1">
+          <mxGeometry height="60" width="120" x="-350" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--31" edge="1" parent="1" source="50UiZk-SPjA7rH6rl8C--11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="50UiZk-SPjA7rH6rl8C--12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--11" parent="1" style="whiteSpace=wrap;html=1;rounded=1;fontFamily=Verdana;fontSize=16;dashed=1;dashPattern=8 8;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spring Boot backend&amp;nbsp;&lt;div&gt;(Future)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-680" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--12" parent="1" style="whiteSpace=wrap;html=1;rounded=1;fontFamily=Verdana;fontSize=16;dashed=1;dashPattern=8 8;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Postgre SQL&lt;div&gt;(Future)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-680" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--20" connectable="0" parent="1" style="group;fontFamily=Verdana;fontSize=16;strokeWidth=2;strokeColor=#d6b656;perimeterSpacing=0;fillColor=#fff2cc;" value="" vertex="1">
+          <mxGeometry height="280" width="320" x="-450" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--4" parent="50UiZk-SPjA7rH6rl8C--20" style="whiteSpace=wrap;html=1;rounded=1;fontFamily=Verdana;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;textDirection=ltr;fontSize=18;strokeColor=#d6b656;fillColor=#fff2cc;" value="Canvas Workspace" vertex="1">
+          <mxGeometry height="280" width="320" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--13" parent="50UiZk-SPjA7rH6rl8C--20" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeColor=#b46504;fillColor=#fad7ac;" value="Toolbar" vertex="1">
+          <mxGeometry height="60" width="120" x="31" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--14" parent="50UiZk-SPjA7rH6rl8C--20" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeColor=#b46504;fillColor=#fad7ac;" value="Properties" vertex="1">
+          <mxGeometry height="60" width="120" x="31" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--15" parent="50UiZk-SPjA7rH6rl8C--20" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeColor=#b46504;fillColor=#fad7ac;" value="Metrics" vertex="1">
+          <mxGeometry height="60" width="120" x="102.5" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--16" parent="50UiZk-SPjA7rH6rl8C--20" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeColor=#b46504;fillColor=#fad7ac;" value="Canvas" vertex="1">
+          <mxGeometry height="60" width="120" x="172" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--17" parent="50UiZk-SPjA7rH6rl8C--20" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=16;strokeColor=#b46504;fillColor=#fad7ac;" value="Controls" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--21" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="" vertex="1">
+          <mxGeometry height="60" width="50" x="-760" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-705" y="170" as="sourcePoint" />
+            <mxPoint x="-655" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-521" y="170" as="sourcePoint" />
+            <mxPoint x="-470" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--32" edge="1" parent="1" source="50UiZk-SPjA7rH6rl8C--4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="50UiZk-SPjA7rH6rl8C--6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--33" edge="1" parent="1" source="50UiZk-SPjA7rH6rl8C--6" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="50UiZk-SPjA7rH6rl8C--8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-430" y="410" as="sourcePoint" />
+            <mxPoint x="-380" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Handles UI rendering and user interaction." vertex="1">
+          <mxGeometry height="80" width="150" x="-660" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Interactive editor for designing system architectures." vertex="1">
+          <mxGeometry height="50" width="170" x="-280" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Executes request flow simulations and computes metrics." vertex="1">
+          <mxGeometry height="50" width="170" x="-230" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Future: Stores diagrams and exposes REST APIs." vertex="1">
+          <mxGeometry height="50" width="170" x="-707" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Future: Persistent storage." vertex="1">
+          <mxGeometry height="50" width="170" x="-700" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Represents nodes, edges, requests, and events." vertex="1">
+          <mxGeometry height="50" width="170" x="-375" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="50UiZk-SPjA7rH6rl8C--44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontSize=16;" value="v0.1" vertex="1">
+          <mxGeometry height="30" width="60" x="-170" y="790" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
