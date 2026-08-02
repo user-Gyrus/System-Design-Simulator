@@ -41,3 +41,65 @@ Keeping the core independent makes the simulator easier to maintain, easier to t
 ## Future Evolution
 
 The current architecture represents the initial foundation of the project. As development progresses, additional modules such as caching, event queues, load balancers, WebSockets, authentication, and monitoring will be introduced while preserving the separation between presentation, simulation, and infrastructure.
+
+# Project Architecture Vision
+
+The System Design Simulator is designed using a layered architecture that separates presentation, domain logic, and infrastructure concerns.
+
+## Major Modules
+
+### Angular Frontend
+
+Responsible for rendering the user interface and handling user interactions.
+
+### Canvas Workspace
+
+Provides an interactive environment where users design distributed system architectures.
+
+### Simulation Engine
+
+Executes simulations, processes requests, calculates metrics, and models system behavior.
+
+### Simulation Domain
+
+Contains the core domain models such as nodes, edges, requests, events, and future infrastructure components.
+
+### Spring Boot Backend (Future)
+
+Provides REST APIs for persistence, collaboration, and future production features.
+
+### PostgreSQL (Future)
+
+Stores user-created diagrams, simulation configurations, and other persistent data.
+
+---
+
+## Project Scope
+
+### Phase 1
+
+- Angular frontend
+- Interactive canvas
+- Local simulation
+- No backend
+
+### Phase 2
+
+- Simulation engine
+- Graph traversal
+- Event queue
+- Request animation
+
+### Phase 3
+
+- Spring Boot
+- REST APIs
+- PostgreSQL persistence
+
+### Phase 4
+
+- Advanced distributed system components
+
+### Phase 5
+
+- Production-ready infrastructure
